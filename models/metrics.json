@@ -1,0 +1,31 @@
+{
+  "soil": {
+    "title": "Soil fertility classifier",
+    "task": "Classification",
+    "algorithm": "SVM (RBF kernel)",
+    "file": "soil_fertility_classifier.joblib",
+    "rows": 400,
+    "accuracy": 0.738,
+    "macro_f1": 0.743
+  },
+  "water": {
+    "title": "Irrigation water regressor",
+    "task": "Regression",
+    "algorithm": "Linear Regression",
+    "file": "irrigation_water_regressor.joblib",
+    "rows": 400,
+    "MAE": 5.071,
+    "RMSE": 6.687,
+    "R2": 0.919
+  },
+  "labour": {
+    "title": "Harvest labour regressor",
+    "task": "Regression",
+    "algorithm": "Random Forest",
+    "file": "harvest_labour_regressor.joblib",
+    "rows": 400,
+    "MAE": 45.594,
+    "RMSE": 85.947,
+    "R2": 0.908
+  }
+}
